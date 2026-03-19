@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galeria - Pintura Eletrostática - KF Tratamento">
+    <title>Galeria - Pintura Eletrostática | KF Tratamento</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: rgb(219, 218, 219);
+            color: #1F2937;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        /* HEADER */
+
+        header {
+            position: sticky;
+            top: 0;
+            background: white;
+            border-bottom: 1px solid #E5E7EB;
+            z-index: 50;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            width: 64px;
+            height: 64px;
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .back-link {
+            text-decoration: none;
+            font-weight: 600;
+            color: #D97706;
+        }
+
+        /* GALERIA */
+
+        .gallery-section {
+            padding: 80px 0;
+            background: white;
+            min-height: 80vh;
+        }
+
+        .gallery-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .gallery-header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .gallery-header p {
+            color: #6B7280;
+        }
+
+        /* CATEGORY BUTTONS */
+        .category-filters {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 12px 24px;
+            border: 2px solid #D97706;
+            background: transparent;
+            color: #D97706;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .filter-btn:hover {
+            background: #D97706;
+            color: white;
+        }
+
+        .filter-btn.active {
+            background: #D97706;
+            color: white;
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.3);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 3px solid #D97706;
+            cursor: pointer;
+            transition: 0.3s;
+            display: none; /* Hidden by default, shown via filter */
+        }
+
+        .gallery-item.show {
+            display: block;
+            animation: fadeIn 0.5s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-item-image {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .gallery-item-image img, .gallery-item-image video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover img, .gallery-item:hover video {
+            transform: scale(1.1);
+        }
+
+        .gallery-item-title {
+            padding: 20px;
+            font-weight: 600;
+        }
+
+        /* MODAL */
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content img, .modal-content video {
+            max-width: 100%;
+            max-height: 90vh;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: -50px;
+            right: 0;
+            font-size: 40px;
+            color: white;
+            cursor: pointer;
+            line-height: 1;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #374151;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 640px) {
+            .category-filters {
+                gap: 10px;
+            }
+            .filter-btn {
+                padding: 8px 16px;
+                font-size: 14px;
+            }
+            .gallery-header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="header-content">
+
+                <a href="index.html" class="logo">
+                    <img src="assets/logo-kf.png" alt="KF Tratamento">
+                </a>
+
+                <a href="index.html" class="back-link">← Voltar</a>
+
+            </div>
+        </div>
+    </header>
+
+
+    <section class="gallery-section">
+
+        <div class="container">
+
+            <div class="gallery-header">
+                <h1>Pintura Eletrostática</h1>
+                <p>Veja alguns resultados dos nossos trabalhos</p>
+            </div>
+
+            <!-- Botões de Categoria -->
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="pintura">Pintura de alumínios</button>
+                <button class="filter-btn" data-filter="perfil">Perfil de alumínio</button>
+                <button class="filter-btn" data-filter="obra">KF na sua obra</button>
+                <button class="filter-btn" data-filter="metais">Ferros e metais diversos</button>
+            </div>
+
+
+            <div class="gallery-grid" id="galleryGrid">
+
+                <!-- Pintura de alumínios (Exemplos do arquivo original) -->
+                <div class="gallery-item" data-category="pintura">
+                    <div class="gallery-item-image">
+                        <img src="assets/pintura2.jfif" alt="Perita">
+                    </div>
+                    <div class="gallery-item-title">Perita</div>
+                </div>
+
+                <div class="gallery-item" data-category="pintura">
+                    <div class="gallery-item-image">
+                        <img src="assets/pintura3.jfif" alt="Aço Corten - WEG">
+                    </div>
+                    <div class="gallery-item-title">Aço Corten - WEG</div>
+                </div>
+
+                <div class="gallery-item" data-category="pintura">
+                    <div class="gallery-item-image">
+                        <img src="assets/pint6.jfif" alt="Branco brilhante">
+                    </div>
+                    <div class="gallery-item-title">Branco brilhante</div>
+                </div>
+
+                <!-- Perfil de alumínio (Placeholders para você preencher) -->
+                <div class="gallery-item" data-category="perfil">
+                    <div class="gallery-item-image">
+                        <img src="assets/pint5.jfif" alt="Perfil Exemplo 1">
+                    </div>
+                    <div class="gallery-item-title">Perfil Exemplo 1</div>
+                </div>
+
+                <!-- KF na sua obra (Placeholders) -->
+                <div class="gallery-item" data-category="obra">
+                    <div class="gallery-item-image">
+                        <img src="assets/projeto5.jpg" alt="Obra Exemplo 1">
+                    </div>
+                    <div class="gallery-item-title">Obra Exemplo 1</div>
+                </div>
+
+                <!-- Ferros e metais diversos (Placeholders) -->
+                <div class="gallery-item" data-category="metais">
+                    <div class="gallery-item-image">
+                        <img src="assets/projeto6.jpg" alt="Metais Exemplo 1">
+                    </div>
+                    <div class="gallery-item-title">Metais Exemplo 1</div>
+                </div>
+
+                <!-- Exemplo de Vídeo (Opcional) -->
+                
+                <div class="gallery-item" data-category="obra">
+                    <div class="gallery-item-image">
+                        <video src="assets/video_obra.mp4" muted loop></video>
+                    </div>
+                    <div class="gallery-item-title">Vídeo da Obra</div>
+                </div> 
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- MODAL -->
+
+    <div class="modal" id="modal">
+        <div class="modal-content" id="modalBody">
+            <span class="modal-close" id="closeModal">&times;</span>
+            <!-- Imagem ou vídeo será inserido aqui via JS -->
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="container">
+            <p>© 2025 KF Tratamento. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        const modal = document.getElementById("modal");
+        const modalBody = document.getElementById("modalBody");
+        const closeModal = document.getElementById("closeModal");
+        const filterBtns = document.querySelectorAll(".filter-btn");
+        const galleryItems = document.querySelectorAll(".gallery-item");
+
+        // Função para filtrar a galeria
+        function filterGallery(category) {
+            galleryItems.forEach(item => {
+                if (category === "all" || item.getAttribute("data-category") === category) {
+                    item.classList.add("show");
+                } else {
+                    item.classList.remove("show");
+                }
+            });
+        }
+
+        // Eventos dos botões de filtro
+        filterBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                // Remove active de todos e adiciona no clicado
+                filterBtns.forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+
+                const filterValue = btn.getAttribute("data-filter");
+                filterGallery(filterValue);
+            });
+        });
+
+        // Inicializar mostrando todos
+        filterGallery("all");
+
+        // Lógica do Modal para Fotos e Vídeos
+        galleryItems.forEach(card => {
+            card.addEventListener("click", () => {
+                const media = card.querySelector("img, video");
+                modalBody.innerHTML = '<span class="modal-close" id="closeModal">&times;</span>';
+                
+                if (media.tagName.toLowerCase() === 'img') {
+                    const newImg = document.createElement('img');
+                    newImg.src = media.src;
+                    modalBody.appendChild(newImg);
+                } else if (media.tagName.toLowerCase() === 'video') {
+                    const newVideo = document.createElement('video');
+                    newVideo.src = media.src;
+                    newVideo.controls = true;
+                    newVideo.autoplay = true;
+                    modalBody.appendChild(newVideo);
+                }
+
+                modal.classList.add("active");
+
+                // Reatribuir evento de fechar já que o innerHTML foi resetado
+                document.getElementById("closeModal").onclick = () => {
+                    modal.classList.remove("active");
+                    modalBody.innerHTML = ''; // Limpa conteúdo ao fechar
+                };
+            });
+        });
+
+        modal.onclick = (e) => {
+            if (e.target === modal) {
+                modal.classList.remove("active");
+                modalBody.innerHTML = '';
+            }
+        }
+
+        // Hover em vídeos nos cards
+        galleryItems.forEach(card => {
+            const video = card.querySelector("video");
+            if (video) {
+                card.addEventListener("mouseenter", () => video.play());
+                card.addEventListener("mouseleave", () => {
+                    video.pause();
+                    video.currentTime = 0;
+                });
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>

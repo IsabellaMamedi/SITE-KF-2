@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="KF Tratamento - Excelência em Pintura Eletrostática, Galvanização e Jateamento de Granalha">
+    <title>KF Tratamento - Transformação de Superfícies com Qualidade Garantida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#home" class="logo">
+                    <img src="assets/logo-kf.png" alt="KF Tratamento">
+                </a>
+
+                <nav>
+                    <a href="#home">Home</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#contato">Contato</a>
+                </nav>
+
+                <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
+                    <img src="assets/whatsapp-icon.png" alt="WhatsApp">
+                    WhatsApp
+                </a>
+
+                <button class="menu-btn" id="menuBtn">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <nav class="mobile-nav" id="mobileNav">
+                    <a href="#home">Home</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#contato">Contato</a>
+                    <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer" class="whatsapp-btn"
+                        style="margin: 0.5rem 1rem;">
+                        <img src="assets/whatsapp-icon.png" alt="WhatsApp">
+                        WhatsApp
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="hero-bg">
+            <div class="hero-bg-circle primary"></div>
+            <div class="hero-bg-circle secondary"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div>
+                        <div class="hero-badge">Excelência em Tratamento de Superfícies</div>
+                        <h1 class="hero-title">Transformação de Superfícies com Qualidade Garantida</h1>
+                        <p class="hero-description">Mais de 20 anos de experiência em Pintura Eletrostática,
+                            Galvanização e Jateamento. Equipamentos de última geração e equipe especializada para seus
+                            projetos.</p>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#servicos" class="btn-primary">
+                            Conheça Nossos Serviços
+                            <span>→</span>
+                        </a>
+                        <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer"
+                            class="btn-secondary">
+                            <img src="assets/whatsapp-icon.png" alt="WhatsApp">
+                            Fale Conosco
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Anos de Experiência</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">8.000m²</div>
+                            <div class="stat-label">Área de Produção</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Projetos Realizados</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="hero-image-wrapper">
+                        <video id="heroVideo" autoplay muted loop playsinline>
+                            <source src="assets/videoPagInicial.mp4" type="video/mp4">
+                            Seu navegador não suporta vídeo.
+                        </video>
+                        <div class="video-controls">
+                            <button id="playPauseBtn" class="video-control-btn" title="Play/Pause">
+                                <svg id="playIcon" class="hidden" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                                <svg id="pauseIcon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                                </svg>
+                            </button>
+                            <button id="muteUnmuteBtn" class="video-control-btn" title="Mute/Unmute">
+                                <svg id="muteIcon" class="hidden" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77zM3 9v6h4l5 5V4L7 9H3z"/>
+                                </svg>
+                                <svg id="unmuteIcon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77zM3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/>
+                                    <path d="M19.8 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77z"/>
+                                    <path d="M4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+                                </svg>
+                                <!-- Optimized mute/unmute SVG below in JS logic for simplicity -->
+                            </button>
+                        </div>
+                        <div class="hero-image-overlay"></div>
+                    </div>
+                    <div class="hero-image-accent"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-divider"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos Serviços</h2>
+                <p class="section-description">Soluções completas para tratamento de superfícies industriais com
+                    qualidade e agilidade garantidas</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="assets/pintura-eletrostatica.png" alt="Pintura Eletrostática">
+                    </div>
+                    <h3 class="service-title">Pintura Eletrostática</h3>
+                    <p class="service-description">Aplicação de revestimento em superfícies metálicas com cobertura
+                        uniforme e durável. Técnica que envolve pó seco carregado eletricamente, curado em forno para
+                        máxima aderência.</p>
+                    <ul class="service-list">
+                        <li>
+                            <div class="service-list-dot"></div><span>Cobertura uniforme e profissional</span>
+                        </li>
+                        <li>
+                            <div class="service-list-dot"></div><span>Máxima aderência ao substrato</span>
+                        </li>
+                        <li>
+                            <div class="service-list-dot"></div><span>Durabilidade garantida</span>
+                        </li>
+                        <li>
+                            <div class="service-list-dot"></div><span>Acabamento de alta qualidade</span>
+                        </li>
+                    </ul>
+                    <div class="service-actions">
+                        <a href="galeria-pintura-eletrostatica.html" class="service-gallery-btn">Ver Galeria</a>
+                        <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer"
+                            class="service-link">
+                            Solicitar Orçamento
+                            <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="assets/galvanizacao.png" alt="Galvanização">
+                    </div>
+                    <h3 class="service-title">Galvanização</h3>
+                    <p class="service-description">Proteção de peças metálicas contra corrosão através do revestimento
+                        with zinco. Impede a interação do metal com ar e umidade, evitando corrosão e prolongando a vida
+                        útil.</p>
+                    <ul class="service-list">
+                        <li>
+                            <div class="service-list-dot"></div><span>Proteção contra corrosão</span>
+                        </li>
+                        <li>
+                            <div class="service-list-dot"></div><span>Longa durabilidade</span>
+                        </li>
+                        <li>
+                            <div class="service-list-dot"></div><span>Reduz manutenção futura</span>
+                        </li>
+                        <li>
+                            <div class="service-list-dot"></div><span>Certificação de qualidade</span>
+                        </li>
+                    </ul>
+                    <div class="service-actions">
+                        <a href="galeria-galvanizacao.html" class="service-gallery-btn">Ver Galeria</a>
+                        <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer"
+                            class="service-link">
+                            Solicitar Orçamento
+                            <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="assets/jateamento.png" alt="Jateamento de Granalha">
+                    </div>
+                    <h3 class="service-title">Jateamento</h3>
+                    <p class="service-description">Técnica de alta performance na remoção de impurezas, ferrugem e
+                        antigos revestimentos. Prepara superfícies para receber novos tratamentos com limpeza profunda.
+                    </p>
+                    <ul class="service-list">
+                        <li>
+                            <div class="service-list-dot"></div><span>Remoção completa de impurezas</span>
+                        </li>
+                        <li>
+                            <div class="service-list-dot"></div><span>Maior aderência de revestimentos</span>
+                        </li>
+                        <li>
+                            <div class="service-list-dot"></div><span>Prolonga vida útil dos materiais</span>
+                        </li>
+                        <li>
+                            <div class="service-list-dot"></div><span>Preparação ideal para pintura</span>
+                        </li>
+                    </ul>
+                    <div class="service-actions">
+                        <a href="galeria-jateamento.html" class="service-gallery-btn">Ver Galeria</a>
+                        <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer"
+                            class="service-link">
+                            Solicitar Orçamento
+                            <span>→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3 class="cta-title">Pronto para transformar suas superfícies?</h3>
+                <p class="cta-description">Entre em contato agora mesmo e solicite um orçamento sem compromisso.</p>
+                <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer" class="cta-btn">
+                    <img src="assets/whatsapp-icon.png" alt="WhatsApp">
+                    Fale Conosco no WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div>
+                        <h2 class="about-title">Sobre a KF Tratamento</h2>
+                        <p class="about-description">A KF Tratamento iniciou suas atividades em 2004 como uma
+                            metalúrgica, construindo empreendimentos na região de Vinhedo - SP. Com o reconhecimento
+                            pela qualidade dos serviços prestados, fomos indicados para outras obras em um ciclo de
+                            confiança e respeito que perdura até hoje.</p>
+                        <p class="about-description">Há mais de 8 anos, expandimos nossos serviços para Pintura
+                            Eletrostática e Galvanização, atendendo diferentes empresas e auxiliando em centenas de
+                            projetos. Hoje, contamos com um espaço de 8.000 m² que suporta nossas linhas de produção de
+                            galvanização e pintura automática.</p>
+                    </div>
+
+                    <div class="differentials">
+                        <h3 class="differentials-title">Nossos Diferenciais</h3>
+                        <div class="differentials-grid">
+                            <div class="differential-item">
+                                <svg class="differential-icon" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <div class="differential-content">
+                                    <h4>Qualidade Garantida</h4>
+                                    <p>Processos rigorosos de controle de qualidade em todos os serviços</p>
+                                </div>
+                            </div>
+                            <div class="differential-item">
+                                <svg class="differential-icon" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <div class="differential-content">
+                                    <h4>Agilidade</h4>
+                                    <p>Prazos competitivos sem comprometer a excelência</p>
+                                </div>
+                            </div>
+                            <div class="differential-item">
+                                <svg class="differential-icon" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <div class="differential-content">
+                                    <h4>Infraestrutura Moderna</h4>
+                                    <p>8.000 m² de área com equipamentos de última geração</p>
+                                </div>
+                            </div>
+                            <div class="differential-item">
+                                <svg class="differential-icon" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <div class="differential-content">
+                                    <h4>Logística Própria</h4>
+                                    <p>Transporte seguro e eficiente de seus materiais</p>
+                                </div>
+                            </div>
+                            <div class="differential-item">
+                                <svg class="differential-icon" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <div class="differential-content">
+                                    <h4>Experiência Comprovada</h4>
+                                    <p>Mais de 20 anos no mercado de tratamento de superfícies</p>
+                                </div>
+                            </div>
+                            <div class="differential-item">
+                                <svg class="differential-icon" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <div class="differential-content">
+                                    <h4>Equipe Especializada</h4>
+                                    <p>Profissionais treinados e certificados em todos os processos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card primary">
+                        <div class="stat-card-number">20+</div>
+                        <div class="stat-card-label">Anos de Experiência</div>
+                        <div class="stat-card-description">Desde 2004 transformando superfícies</div>
+                    </div>
+                    <div class="stat-card secondary">
+                        <div class="stat-card-number">8.000m²</div>
+                        <div class="stat-card-label">Área de Produção</div>
+                        <div class="stat-card-description">Equipamentos de última geração</div>
+                    </div>
+                    <div class="stat-card primary-light">
+                        <div class="stat-card-number">500+</div>
+                        <div class="stat-card-label">Projetos Realizados</div>
+                        <div class="stat-card-description">Satisfação garantida em cada um</div>
+                    </div>
+                    <div class="stat-card secondary-light">
+                        <div class="stat-card-number">100%</div>
+                        <div class="stat-card-label">Satisfação Garantida</div>
+                        <div class="stat-card-description">Compromisso com a excelência</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Entre em Contato</h2>
+                <p class="section-description">Estamos prontos para ajudar com suas necessidades de tratamento de
+                    superfícies</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="contact-item-content">
+                            <h4>Endereço</h4>
+                            <p>R. José de Rezende Meirelles, 3780A<br>Vila Hipica, Vinhedo - SP, 13286-138</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <img src="assets/whatsapp-icon.png" alt="WhatsApp" style="width: 1.5rem; height: 1.5rem;">
+                        </div>
+                        <div class="contact-item-content">
+                            <h4>Telefone / WhatsApp</h4>
+                            <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer">+55 19
+                                989175810</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="contact-item-content">
+                            <h4>Email</h4>
+                            <a href="mailto:contato@kftratamento.com.br">contato@kftratamento.com.br</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="contact-item-content">
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Quinta: 7:00 - 17:00<br>Sexta: 7:00 - 16:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nome">Nome *</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <input type="text" id="assunto" name="assunto" placeholder="Assunto da mensagem">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem *</label>
+                            <textarea id="mensagem" name="mensagem" placeholder="Descreva sua necessidade..." rows="5"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="form-submit">Enviar Mensagem</button>
+
+                        <p class="form-privacy">Respeitamos sua privacidade. Seus dados não serão compartilhados.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-grid">
+                    <div>
+                        <div class="footer-brand">
+                            <img src="assets/logo-kf.png" alt="KF Tratamento">
+                            <div class="footer-brand-text">
+                                <strong>KF Tratamento</strong>
+                                <small>Superfícies Industriais</small>
+                            </div>
+                        </div>
+                        <p class="footer-description">Especialistas em tratamento de superfícies industriais com
+                            qualidade garantida desde 2004.</p>
+                    </div>
+
+                    <div>
+                        <h4>Links Rápidos</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#servicos">Serviços</a></li>
+                            <li><a href="#sobre">Sobre</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>Serviços</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#servicos">Pintura Eletrostática</a></li>
+                            <li><a href="#servicos">Galvanização</a></li>
+                            <li><a href="#servicos">Jateamento de Granalha</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>Contato</h4>
+                        <ul class="space-y-3">
+                            <li><a href="tel:+5519989175810" style="font-weight: 600;">+55 19 98917-5810</a></li>
+                            <li><a href="mailto:contato@kftratamento.com.br"
+                                    class="break-all">contato@kftratamento.com.br</a></li>
+                            <li>
+                                <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer"
+                                    style="display: inline-flex; align-items: center; gap: 0.5rem;">
+                                    <img src="assets/whatsapp-icon.png" alt="WhatsApp"
+                                        style="width: 1.25rem; height: 1.25rem;">
+                                    WhatsApp
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-divider"></div>
+
+                <div class="footer-bottom">
+                    <p id="year">© 2025 KF Tratamento. Todos os direitos reservados.</p>
+                    <div class="footer-links">
+                        <a href="#">Política de Privacidade</a>
+                        <a href="#">Termos de Serviço</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating WhatsApp Button -->
+        <a href="https://wa.me/5519989175810" target="_blank" rel="noopener noreferrer" class="whatsapp-float"
+            title="Fale conosco no WhatsApp">
+            <img src="assets/whatsapp-icon.png" alt="WhatsApp">
+        </a>
+    </footer>
+
+    <script>
+        // Menu Mobile Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        menuBtn.addEventListener('click', () => {
+            menuBtn.classList.toggle('active');
+        });
+
+        // Fechar menu ao clicar em um link
+        const mobileNav = document.getElementById('mobileNav');
+        const mobileLinks = mobileNav.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuBtn.classList.remove('active');
+            });
+        });
+
+        // Fechar menu ao clicar fora
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('header')) {
+                menuBtn.classList.remove('active');
+            }
+        });
+
+        // Video Controls Logic
+        const video = document.getElementById('heroVideo');
+        const playPauseBtn = document.getElementById('playPauseBtn');
+        const muteUnmuteBtn = document.getElementById('muteUnmuteBtn');
+        const playIcon = document.getElementById('playIcon');
+        const pauseIcon = document.getElementById('pauseIcon');
+        const muteIcon = document.getElementById('muteIcon');
+        const unmuteIcon = document.getElementById('unmuteIcon');
+
+        playPauseBtn.addEventListener('click', () => {
+            if (video.paused) {
+                video.play();
+                playIcon.classList.add('hidden');
+                pauseIcon.classList.remove('hidden');
+            } else {
+                video.pause();
+                playIcon.classList.remove('hidden');
+                pauseIcon.classList.add('hidden');
+            }
+        });
+
+        muteUnmuteBtn.addEventListener('click', () => {
+            if (video.muted) {
+                video.muted = false;
+                muteIcon.classList.add('hidden');
+                unmuteIcon.classList.remove('hidden');
+            } else {
+                video.muted = true;
+                muteIcon.classList.remove('hidden');
+                unmuteIcon.classList.add('hidden');
+            }
+        });
+
+        // Form Submission
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const nome = document.getElementById('nome').value;
+                const email = document.getElementById('email').value;
+                const assunto = document.getElementById('assunto').value;
+                const mensagem = document.getElementById('mensagem').value;
+
+                if (!nome || !email || !mensagem) {
+                    alert('Por favor, preencha todos os campos obrigatórios!');
+                    return;
+                }
+
+                let whatsappMessage = `Nome: ${nome}\nEmail: ${email}`;
+
+                if (assunto) {
+                    whatsappMessage += `\nAssunto: ${assunto}`;
+                }
+
+                whatsappMessage += `\n\nMensagem:\n${mensagem}`;
+
+                whatsappMessage = encodeURIComponent(whatsappMessage);
+
+                window.open(`https://wa.me/5519989175810?text=${whatsappMessage}`, '_blank');
+
+                setTimeout(() => {
+                    contactForm.reset();
+                }, 500);
+                alert('Mensagem enviada! Você será redirecionado para o WhatsApp.');
+            });
+        }
+
+        // Scroll suave para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Atualizar ano no footer
+        document.getElementById('year').textContent = `© ${new Date().getFullYear()} KF Tratamento. Todos os direitos reservados.`;
+
+        console.log('✅ KF Tratamento - Site carregado com sucesso!');
+    </script>
+</body>
+
+</html>
